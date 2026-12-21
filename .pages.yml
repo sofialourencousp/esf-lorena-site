@@ -1,0 +1,29 @@
+media: {input: uploads, output: /uploads}
+content:
+  - {name: site, label: Textos e indicadores do site, type: file, path: content/site.json, format: json, fields: [
+      {name: name, type: string}, {name: tagline, type: string}, {name: esfBrasil, type: string},
+      {name: heroImage, type: image}, {name: heroTitle, type: string}, {name: heroText, type: text},
+      {name: about, type: text}, {name: eyebrow, type: string}, {name: aboutTitle, type: string}, {name: quote, type: text}, {name: axesTitle, type: string}, {name: axesText, type: text}, {name: methodTitle, type: string}, {name: methodText, type: text}, {name: impactNote, type: text}, {name: teamText, type: text}, {name: teamGroups, type: string, list: true}, {name: joinText, type: text}, {name: partnerText, type: text}, {name: method, type: object, list: true, fields: [{name: title, type: string},{name: text, type: text}]}, {name: esfHistory, type: text}, {name: nucleoHistory, type: text},
+      {name: mission, type: text}, {name: vision, type: text}, {name: values, type: text}, {name: volunteer, type: text},
+      {name: stats, type: object, list: true, fields: [{name: label, type: string},{name: value, type: string}]},
+      {name: axes, type: object, list: true, fields: [{name: short, type: string},{name: name, type: string},{name: text, type: text},{name: bullets, type: string, list: true},{name: image, type: image}]},
+      {name: timeline, type: object, list: true, fields: [{name: year, type: string},{name: text, type: text}]},
+      {name: partners, type: object, list: true, fields: [{name: name, type: string},{name: url, type: string},{name: logo, type: image}]},
+      {name: stories, type: object, list: true, fields: [{name: author, type: string},{name: text, type: text}]},
+      {name: contact, type: object, fields: [{name: email, type: string},{name: instagram, type: string},{name: linkedin, type: string},{name: address, type: string},{name: formAction, type: string}]}]}
+  - {name: projects, label: Projetos, type: file, path: content/projects.json, format: json, fields: [{name: items, type: object, list: true, fields: [
+      {name: slug, type: string, description: "sem espaços/acentos, ex: horta-escolar"}, {name: name, type: string}, {name: cover, type: image},
+      {name: axis, type: string}, {name: status, type: select, options: {values: [Em andamento, Concluído, Em planejamento, Suspenso]}},
+      {name: featured, type: boolean}, {name: summary, type: text}, {name: description, type: text}, {name: objectives, type: text},
+      {name: justification, type: text}, {name: audience, type: text}, {name: activities, type: text}, {name: results, type: text}, {name: partners, type: text},
+      {name: gallery, type: object, list: true, fields: [{name: image, type: image},{name: caption, type: string}]}]}]}
+  - {name: news, label: Notícias e eventos, type: file, path: content/news.json, format: json, fields: [{name: items, type: object, list: true, fields: [
+      {name: slug, type: string}, {name: title, type: string}, {name: cover, type: image}, {name: date, type: string, description: "AAAA-MM-DD (data futura = agendada)"},
+      {name: category, type: string}, {name: status, type: select, options: {values: [publicado, rascunho]}}, {name: summary, type: text}, {name: content, type: text}]}]}
+  - {name: team, label: Equipe, type: file, path: content/team.json, format: json, fields: [{name: items, type: object, list: true, fields: [
+      {name: name, type: string}, {name: role, type: string}, {name: group, type: string, description: "Presidência, Diretoria, Coordenações, Voluntários…"}, {name: area, type: string}, {name: photo, type: image}, {name: bio, type: text}]}]}
+  - {name: selection, label: Processo seletivo, type: file, path: content/selection.json, format: json, fields: [
+      {name: open, type: boolean}, {name: closedMessage, type: text}, {name: intro, type: text}, {name: who, type: text}, {name: areas, type: text}, {name: steps, type: text}, {name: schedule, type: text},
+      {name: faq, type: object, list: true, fields: [{name: q, type: string},{name: a, type: text}]}, {name: link, type: string}, {name: interestLink, type: string}]}
+  - {name: docs, label: Transparência (PDFs), type: file, path: content/docs.json, format: json, fields: [{name: items, type: object, list: true, fields: [
+      {name: title, type: string},{name: year, type: string},{name: category, type: string},{name: file, type: file}]}]}
