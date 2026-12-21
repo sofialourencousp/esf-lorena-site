@@ -1,0 +1,117 @@
+{
+ "name": "Engenheiros Sem Fronteiras – Núcleo Lorena",
+ "tagline": "Engenharia a serviço da transformação social.",
+ "esfBrasil": "https://esf.org.br/",
+ "heroImage": "",
+ "heroTitle": "A engenharia que transforma realidades.",
+ "heroText": "Conectamos conhecimento, pessoas e propósito para construir soluções que geram impacto social.",
+ "about": "O Engenheiros Sem Fronteiras – Núcleo Lorena reúne estudantes e profissionais em torno de uma convicção simples: conhecimento técnico só faz sentido quando chega a quem mais precisa.\n\nSomos um núcleo universitário da rede ESF Brasil, parte da Engineers Without Borders International. Trabalhamos com comunidades, associações e instituições de Lorena e região em projetos de infraestrutura, tecnologia, educação e sustentabilidade.",
+ "stats": [
+  {
+   "label": "Voluntários",
+   "value": ""
+  },
+  {
+   "label": "Projetos realizados",
+   "value": ""
+  },
+  {
+   "label": "Comunidades atendidas",
+   "value": ""
+  },
+  {
+   "label": "Pessoas impactadas",
+   "value": ""
+  },
+  {
+   "label": "Horas de voluntariado",
+   "value": ""
+  }
+ ],
+ "axes": [
+  {
+   "short": "Infraestrutura",
+   "name": "Infraestrutura e Assistência Básica",
+   "text": "Água, saneamento, acessibilidade e espaços comunitários: obras pequenas em escala, pensadas para durar.",
+   "bullets": [
+    "Captação e tratamento de água",
+    "Saneamento e resíduos",
+    "Acessibilidade e reformas",
+    "Espaços de convivência"
+   ],
+   "image": ""
+  },
+  {
+   "short": "Tecnologia",
+   "name": "Tecnologia e Inovação",
+   "text": "Prototipagem, automação e dados aplicados a problemas concretos de comunidades e instituições parceiras.",
+   "bullets": [],
+   "image": ""
+  },
+  {
+   "short": "Educação",
+   "name": "Educação e Capacitação",
+   "text": "Oficinas, mentorias e formação em engenharia que ampliam repertório e abrem caminhos para novas gerações.",
+   "bullets": [],
+   "image": ""
+  },
+  {
+   "short": "Sustentabilidade",
+   "name": "Sustentabilidade e Meio Ambiente",
+   "text": "Hortas, energia, reaproveitamento e cuidado com o território como parte da solução técnica.",
+   "bullets": [],
+   "image": ""
+  }
+ ],
+ "partners": [],
+ "esfHistory": "",
+ "nucleoHistory": "",
+ "mission": "",
+ "vision": "",
+ "values": "",
+ "timeline": [],
+ "stories": [],
+ "volunteer": "",
+ "contact": {
+  "email": "",
+  "instagram": "",
+  "linkedin": "",
+  "address": "",
+  "formAction": ""
+ },
+ "eyebrow": "Engenheiros Sem Fronteiras · Núcleo Lorena",
+ "aboutTitle": "Engenharia, propósito e transformação.",
+ "quote": "Promover o desenvolvimento humano e sustentável por meio da engenharia.",
+ "axesTitle": "Quatro frentes, um mesmo compromisso.",
+ "axesText": "Atuamos onde a engenharia encontra uma necessidade concreta — sempre com uma comunidade ou instituição parceira ao lado.",
+ "methodTitle": "Método antes da obra.",
+ "methodText": "Nenhum projeto começa com uma solução pronta. Começa com perguntas, visita de campo e um desenho feito junto com quem vai usar.",
+ "method": [
+  {
+   "title": "Escuta e diagnóstico",
+   "text": "Aproximação com a comunidade ou instituição, visitas de campo e definição conjunta do problema a resolver."
+  },
+  {
+   "title": "Co-criação",
+   "text": "Estudo de alternativas, desenho da solução e validação com quem vai usar — incluindo custos e manutenção."
+  },
+  {
+   "title": "Execução",
+   "text": "Mobilização de equipe, materiais e parceiros para construir, instalar ou implantar com segurança."
+  },
+  {
+   "title": "Entrega e acompanhamento",
+   "text": "Capacitação dos usuários, registro técnico do projeto e acompanhamento do funcionamento depois da entrega."
+  }
+ ],
+ "impactNote": "Os indicadores oficiais são consolidados pela diretoria e publicados anualmente, junto aos relatórios de atividades e à prestação de contas.",
+ "teamText": "Estudantes de qualquer área, orientados por profissionais de engenharia, organizados em diretorias e coordenações de projeto. Gente que divide o tempo entre aula, estágio e a responsabilidade de entregar algo real.",
+ "teamGroups": [
+  "Diretoria executiva",
+  "Projetos",
+  "Gestão de pessoas",
+  "Comunicação e marketing"
+ ],
+ "joinText": "Se você acredita que engenharia pode ser ferramenta de transformação, existe um lugar para você aqui — em projetos, comunicação, gestão ou formação.",
+ "partnerText": "Espaço reservado para as marcas das instituições que caminham com o núcleo."
+}
